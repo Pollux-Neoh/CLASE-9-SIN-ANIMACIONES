@@ -1,0 +1,208 @@
+/* ===== RESET GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f052e;
+  color: #ffffff;
+  margin: 0;
+  position: relative;
+}
+
+/* ===== FONDO DESENFOCADO ===== */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("../img/cerebrobg.png") no-repeat center/cover;
+  filter: blur(8px);
+  z-index: -2;
+}
+
+/* CAPA OSCURA ENCIMA */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: -1;
+}
+
+/* ===== SCROLL NORMAL (sin animación) ===== */
+html {
+  scroll-behavior: auto;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  color: #00cfff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.logo:hover {
+  color: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #0a0225;
+  align-items: center;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+.nav a:hover {
+  color: #00cfff;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(15, 5, 46, 0.7);
+  backdrop-filter: blur(7px);
+}
+
+/* CONTENIDO HERO */
+.hero-text {
+  max-width: 700px;
+}
+
+/* TÍTULO */
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff, #00cfff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* TEXTO */
+.hero-text p {
+  color: #cbd5ff;
+  margin-bottom: 30px;
+}
+
+/* ===== BOTÓN ===== */
+.btn-primary {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 198, 255, 0.35);
+}
+
+
+
+/* ===== SECCIONES ===== */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* ===== BENEFICIOS ===== */
+.flex {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1a0d4d;
+  padding: 25px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* HOVER SIN MOVIMIENTO */
+.card:hover {
+  background: #2a1170;
+}
+
+/* ===== AGENDA ===== */
+.agenda {
+  background: #f4f4f4;
+  color: #111;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.agenda-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.agenda-item {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.agenda-item span {
+  font-weight: bold;
+  text-align: right;
+  padding-right: 15px;
+}
+
+.agenda-item p {
+  text-align: left;
+  color: #555;
+}
+
+/* ===== REGISTRO ===== */
+.registro {
+  background: linear-gradient(90deg, #0d0333, #00cfff);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* ===== FORMULARIO ===== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  margin: auto;
+  gap: 12px;
+}
+
+.formulario input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.formulario button {
+  margin-top: 10px;
+}
